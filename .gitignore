@@ -37,3 +37,6 @@ vendor/
 *.tgz
 *.zip
 *.ipa
+
+# Local TMDB API key (never commit)
+src/config.local.ts

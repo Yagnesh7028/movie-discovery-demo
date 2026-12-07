@@ -1,0 +1,37 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/OFL.txt",
+      "sha1": "8933c7948bd10241c845d070f298b5b13c431191"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans-Bold.ttf",
+      "sha1": "b262576ecb7aba16ab2cfa3b7be672059c9380ac"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans-Medium.ttf",
+      "sha1": "b285a956cd5c440e7d0481fb0ab9ec73cd80eb5a"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans-Regular.ttf",
+      "sha1": "edbbc6853f0df906103d43c0dd0c72753c9fbcca"
+    },
+    {
+      "path": "src/assets/fonts/PlusJakartaSans-SemiBold.ttf",
+      "sha1": "73b56bf07becaa8abcf5cbc50413216de1120dc0"
+    },
+    {
+      "path": "src/assets/fonts/Sora-Bold.ttf",
+      "sha1": "6cb6b9115024f9068d66cace4d054b63cfdeb1e6"
+    },
+    {
+      "path": "src/assets/fonts/Sora-ExtraBold.ttf",
+      "sha1": "04b82facea3443107dd8e5b91c940010e13814b8"
+    },
+    {
+      "path": "src/assets/fonts/Sora-SemiBold.ttf",
+      "sha1": "f817f2cf3e4f7d8f1bdcfee43543d523163a3d22"
+    }
+  ]
+}

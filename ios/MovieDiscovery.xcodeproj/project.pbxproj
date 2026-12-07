@@ -8,24 +8,40 @@
 
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-MovieDiscovery.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-MovieDiscovery.a */; };
+		12B6F04E003E42838D77A7EA /* Sora-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2673377FB4434DA99A73EAB0 /* Sora-ExtraBold.ttf */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		21AA6B9135CA44B2A29E88EC /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4890029989034F46BE751A8C /* OFL.txt */; };
+		3718A049EE954B8E8A824442 /* PlusJakartaSans-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9D59EB4ADA8F49538EEE5211 /* PlusJakartaSans-Medium.ttf */; };
+		71C6043603E4461AA2194C79 /* Sora-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5FD31251572D4F7F9DBF6215 /* Sora-Bold.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		761780EF2CA45674006654EF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EE2CA45674006654EF /* SceneDelegate.swift */; };
+		7F74E239392E43BDA49E1B7C /* PlusJakartaSans-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 47724959F86C4B298C96C412 /* PlusJakartaSans-Regular.ttf */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		84BF7D3F07AEF7B39DEEB163 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		CAEE22F756BF4C30B90692B4 /* PlusJakartaSans-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 76B144B77E9F4B7991213094 /* PlusJakartaSans-Bold.ttf */; };
+		E3267099D22349AF870E1EF3 /* PlusJakartaSans-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0E62D16A6F9941FAA6EAA66F /* PlusJakartaSans-SemiBold.ttf */; };
+		EF75AE623FA140D1885758C6 /* Sora-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 08581DCA97024897BEFA2B76 /* Sora-SemiBold.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		08581DCA97024897BEFA2B76 /* Sora-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-SemiBold.ttf"; path = "../src/assets/fonts/Sora-SemiBold.ttf"; sourceTree = "<group>"; };
+		0E62D16A6F9941FAA6EAA66F /* PlusJakartaSans-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-SemiBold.ttf"; path = "../src/assets/fonts/PlusJakartaSans-SemiBold.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* MovieDiscovery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieDiscovery.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = MovieDiscovery/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = MovieDiscovery/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = MovieDiscovery/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		2673377FB4434DA99A73EAB0 /* Sora-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-ExtraBold.ttf"; path = "../src/assets/fonts/Sora-ExtraBold.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-MovieDiscovery.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MovieDiscovery.debug.xcconfig"; path = "Target Support Files/Pods-MovieDiscovery/Pods-MovieDiscovery.debug.xcconfig"; sourceTree = "<group>"; };
+		47724959F86C4B298C96C412 /* PlusJakartaSans-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Regular.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Regular.ttf"; sourceTree = "<group>"; };
+		4890029989034F46BE751A8C /* OFL.txt */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = OFL.txt; path = ../src/assets/fonts/OFL.txt; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-MovieDiscovery.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MovieDiscovery.release.xcconfig"; path = "Target Support Files/Pods-MovieDiscovery/Pods-MovieDiscovery.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-MovieDiscovery.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-MovieDiscovery.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5FD31251572D4F7F9DBF6215 /* Sora-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-Bold.ttf"; path = "../src/assets/fonts/Sora-Bold.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = MovieDiscovery/AppDelegate.swift; sourceTree = "<group>"; };
 		761780EE2CA45674006654EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SceneDelegate.swift; path = MovieDiscovery/SceneDelegate.swift; sourceTree = "<group>"; };
+		76B144B77E9F4B7991213094 /* PlusJakartaSans-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Bold.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Bold.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = MovieDiscovery/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		9D59EB4ADA8F49538EEE5211 /* PlusJakartaSans-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-Medium.ttf"; path = "../src/assets/fonts/PlusJakartaSans-Medium.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -78,6 +94,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				E4C7427993464978A26801D0 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -99,6 +116,22 @@
 				5709B34CF0A7D63546082F79 /* Pods-MovieDiscovery.release.xcconfig */,
 			);
 			path = Pods;
+			sourceTree = "<group>";
+		};
+		E4C7427993464978A26801D0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				76B144B77E9F4B7991213094 /* PlusJakartaSans-Bold.ttf */,
+				9D59EB4ADA8F49538EEE5211 /* PlusJakartaSans-Medium.ttf */,
+				47724959F86C4B298C96C412 /* PlusJakartaSans-Regular.ttf */,
+				0E62D16A6F9941FAA6EAA66F /* PlusJakartaSans-SemiBold.ttf */,
+				5FD31251572D4F7F9DBF6215 /* Sora-Bold.ttf */,
+				2673377FB4434DA99A73EAB0 /* Sora-ExtraBold.ttf */,
+				08581DCA97024897BEFA2B76 /* Sora-SemiBold.ttf */,
+				4890029989034F46BE751A8C /* OFL.txt */,
+			);
+			name = Resources;
+			path = "";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -164,6 +197,14 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				84BF7D3F07AEF7B39DEEB163 /* PrivacyInfo.xcprivacy in Resources */,
+				CAEE22F756BF4C30B90692B4 /* PlusJakartaSans-Bold.ttf in Resources */,
+				3718A049EE954B8E8A824442 /* PlusJakartaSans-Medium.ttf in Resources */,
+				7F74E239392E43BDA49E1B7C /* PlusJakartaSans-Regular.ttf in Resources */,
+				E3267099D22349AF870E1EF3 /* PlusJakartaSans-SemiBold.ttf in Resources */,
+				71C6043603E4461AA2194C79 /* Sora-Bold.ttf in Resources */,
+				12B6F04E003E42838D77A7EA /* Sora-ExtraBold.ttf in Resources */,
+				EF75AE623FA140D1885758C6 /* Sora-SemiBold.ttf in Resources */,
+				21AA6B9135CA44B2A29E88EC /* OFL.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
